@@ -1,0 +1,13 @@
+name: Ggunoboclan
+version: '1.0'
+main: org.ggunoboclan.clan.Ggunoboclan
+api-version: '1.21'
+authors: [ GGunobo ]
+description: 꾸놓보가 제작한 클랜 시스템 입니다.
+softdepend: [PlaceholderAPI, LuckPerms]
+commands:
+  클랜:
+    description: 클랜 시스템 메인 명령어
+    usage: /클랜
+  ㅋ:
+    description: 클랜 채팅용 단축 명령어

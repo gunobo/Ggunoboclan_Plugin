@@ -4,8 +4,6 @@ import org.bukkit.Location;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.UUID;
-import java.util.ArrayList;
-import java.util.List;
 
 public class Clan {
     private final String name;

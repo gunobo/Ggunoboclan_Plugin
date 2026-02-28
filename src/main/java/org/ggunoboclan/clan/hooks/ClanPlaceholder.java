@@ -40,12 +40,12 @@ public class ClanPlaceholder extends PlaceholderExpansion {
 
         Clan clan = plugin.getClanManager().getClanByPlayer(player.getUniqueId());
 
-        // %clan_name% : 클랜 이름 출력
+        // %ggunoboclan_name% : 클랜 이름 출력
         if (params.equalsIgnoreCase("name")) {
             return clan != null ? clan.getName() : "없음";
         }
 
-        // %clan_tag% : [클랜이름] 형식으로 출력
+        // %ggunoboclan_tag% : [클랜이름] 형식으로 출력
         if (params.equalsIgnoreCase("tag")) {
             return clan != null ? "§b[" + clan.getName() + "]" : "";
         }

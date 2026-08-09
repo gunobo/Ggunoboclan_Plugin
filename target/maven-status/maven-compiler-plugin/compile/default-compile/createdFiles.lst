@@ -1,6 +1,6 @@
-org\ggunoboclan\clan\data\Clan.class
-org\ggunoboclan\clan\commands\ClanCommand.class
-org\ggunoboclan\clan\Ggunoboclan.class
-org\ggunoboclan\clan\listeners\ClanListener.class
-org\ggunoboclan\clan\data\ClanManager.class
-org\ggunoboclan\clan\hooks\ClanPlaceholder.class
+org/ggunoboclan/clan/data/Clan.class
+org/ggunoboclan/clan/listeners/ClanListener.class
+org/ggunoboclan/clan/commands/ClanCommand.class
+org/ggunoboclan/clan/data/ClanManager.class
+org/ggunoboclan/clan/Ggunoboclan.class
+org/ggunoboclan/clan/hooks/ClanPlaceholder.class
